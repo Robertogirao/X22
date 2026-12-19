@@ -1,5 +1,25 @@
 # Ajustes do Second Chance
 
+## Pista base pronta — novo ajuste
+
+Extraia **Zappy-Base-Second-Chance.zip** na raiz do projeto que já recebeu a atualização anterior. Mescle a pasta `Assets` e substitua este guia. O novo ZIP contém somente a cena base, seu `.meta` e este guia; não substitui a biblioteca `Second Chance.asset` nem seus cadastros.
+
+Para criar seus quadros:
+
+1. No painel **Project**, abra **Assets > Pistas > Quadros Second Chance**.
+2. Selecione **Base Second Chance.unity** e pressione **Ctrl+D**. Renomeie a cópia, por exemplo, para **SC 01**.
+3. Dê dois cliques na cópia para abri-la. Se o Unity perguntar sobre salvar a cena anterior, escolha conforme o trabalho que estiver editando.
+4. Ative a visualização **2D** na janela Scene. A base já contém câmera, paredes, fundo, largada, chegada e **Teste da pista** configurado. A área **Obstaculos** está vazia para montar seu percurso com as peças de **Assets > Pistas > Prefabs > Obstaculos**.
+5. Salve com **Ctrl+S**, teste com **Play** e depois pare o Play.
+6. Com a cópia aberta, vá a **Torneio > Second Chance > Biblioteca de quadros** e clique em **Cadastrar cena aberta**.
+7. Confira **Incluir no sorteio** e os limites de participantes. No painel do torneio, ative **Second Chance** e use **Gerar prévia**.
+
+Duplique a base novamente para cada quadro novo. A base é um modelo de montagem e não vem cadastrada no sorteio; cadastre suas cópias depois de montar e testar cada percurso.
+
+Este fluxo abre uma cena pronta pelo painel Project. Ele não usa **Pistas > Nova pista vazia** nem a criação de uma cena temporária aditiva indicada no erro de cena Untitled não salva.
+
+As referências e os componentes da nova cena foram conferidos estaticamente. O Editor Unity não está instalado neste ambiente; a importação, o Play e a aparência final precisam ser conferidos no seu Unity.
+
 ## O que foi ajustado
 
 - A apresentação **BACK IN THE RACE** mantém sua opacidade até o final. O fade de saída foi retirado; a entrada e a apresentação dos participantes continuam.
@@ -14,7 +34,7 @@
 3. Mescle a pasta `Assets` e substitua os arquivos de mesmo nome. Não apague a pasta `Assets` existente. O pacote traz apenas os scripts necessários, seus arquivos `.meta`, a nova biblioteca e este guia.
 4. Abra o projeto com Unity **6000.4.11f1** e aguarde a recompilação/importação.
 
-O ZIP contém apenas as atualizações. Ele não altera suas preferências salvas, temas, paletas, músicas ou cenas existentes. O projeto completo publicado no GitHub corresponde aos arquivos enviados nesta conversa com esses ajustes aplicados.
+O ZIP contém apenas as atualizações. Ele não altera suas preferências salvas, temas, paletas, músicas ou cenas existentes. A publicação no GitHub contém somente os arquivos dos ajustes e seus pacotes ZIP.
 
 ## Cadastrar seus quadros
 
